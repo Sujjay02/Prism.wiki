@@ -1,5 +1,3 @@
-# AI Integration
-
 How Prism leverages Google's Gemini 3 models for intelligent code generation and analysis.
 
 ---
