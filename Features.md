@@ -1,5 +1,3 @@
-# Features
-
 A comprehensive guide to everything Prism can do.
 
 ---
