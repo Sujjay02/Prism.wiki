@@ -1,5 +1,3 @@
-# Architecture
-
 An overview of Prism's technical architecture, data flow, and project structure.
 
 ---
