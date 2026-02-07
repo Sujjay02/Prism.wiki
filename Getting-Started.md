@@ -1,5 +1,3 @@
-# Getting Started
-
 Get Prism up and running in under 5 minutes.
 
 ---
